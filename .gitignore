@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+credentials.json
+token.json
+todos.md
+roast_log.md
+*.egg-info/
+dist/
+gmail_ctrl.db
